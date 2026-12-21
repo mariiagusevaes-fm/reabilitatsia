@@ -2,14 +2,6 @@ User-Agent: *
 Disallow: /page26170224.html
 Disallow: /page26192735.html
 Disallow: /header
-Disallow: /page26193347.html
-Disallow: /statsionar
-Disallow: /page26193344.html
-Disallow: /protesirovanie
-Disallow: /page32612688.html
-Disallow: /nevrologiya
-Disallow: /page32614877.html
-Disallow: /psihoterapiya
 Disallow: /page34822754.html
 Disallow: /tilda/form*
 Disallow: /tilda/rec*
